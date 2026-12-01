@@ -111,6 +111,85 @@ a { color: var(--teal); }
 
 .btn:hover { background: var(--teal-dark); }
 
+.btn-outline {
+  background: transparent;
+  color: var(--teal);
+  border: 2px solid var(--teal);
+  margin-left: 10px;
+}
+
+.btn-outline:hover { background: var(--teal); color: #ffffff; }
+
+/* Consultation form */
+.form-card { max-width: 720px; margin-top: 28px; }
+
+.consult-form .field-label {
+  display: block;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 20px 0 6px;
+}
+
+.consult-form .field-label:first-of-type { margin-top: 0; }
+
+.consult-form input[type="text"],
+.consult-form input[type="email"],
+.consult-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+.consult-form textarea { min-height: 90px; resize: vertical; }
+
+.consult-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 24px 0 0;
+}
+
+.consult-form legend {
+  font-weight: 600;
+  color: var(--navy);
+  padding: 0;
+  margin-bottom: 6px;
+}
+
+.consult-form .choice {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.consult-form .choice input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: var(--teal);
+  flex-shrink: 0;
+}
+
+.consult-form .form-note {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+
+.consult-form button[type="submit"] {
+  margin-top: 28px;
+  cursor: pointer;
+  border: 0;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
 /* Sections */
 .section { padding: 56px 0; }
 .section-alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }

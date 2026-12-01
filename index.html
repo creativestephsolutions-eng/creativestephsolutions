@@ -15,6 +15,7 @@
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
+      <a href="#consultation">Free Consultation</a>
       <a href="#how">How It Works</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
@@ -27,7 +28,7 @@
     <div class="container">
       <h1>Your business, online — without the runaround.</h1>
       <p class="lede">I'm Stephanie. I build websites, set up Facebook pages and business email, keep your Facebook running, and do other advertising to get your business seen — for small businesses all across the United States that don't have time for all of it. I take on smaller-scale projects at affordable rates, well below what the big agencies charge — if you're a sole proprietor, a small LLC, a handyman, or just a small business getting started, this is for you. No jargon, no upsell games. You tell me what you need, I tell you what it'll cost, and I get it done.</p>
-      <p><a class="btn" href="mailto:creativestephsolutions@gmail.com">Email me about your project</a></p>
+      <p><a class="btn" href="mailto:creativestephsolutions@gmail.com">Email me about your project</a> <a class="btn btn-outline" href="#consultation">Get a free consultation</a></p>
     </div>
   </section>
 
@@ -73,6 +74,68 @@
       <p>And because I'm not an agency with a big office and a dozen people on payroll, what I charge is a fraction of what they'd charge you for the same work. Small businesses aren't supposed to need a big-business budget just to look like a real business online.</p>
       <p>The truth is, most small businesses need this more than they think. If you don't have a website, customers can't find you. If your Facebook page is half-finished, it looks like you've closed up shop. If you're still running your business off a personal email address, people don't take you as seriously as they should. That's costing you customers every single day — and fixing it doesn't have to cost you a fortune.</p>
       <p>Tell me what you need, and I'll tell you what it'll cost. That's it. No jargon, no pressure, no runaround.</p>
+      <p><a class="btn" href="#consultation">Start with a free consultation</a></p>
+    </div>
+  </section>
+
+  <section id="consultation" class="section">
+    <div class="container">
+      <h2>Free Consultation</h2>
+      <p class="section-intro">Not sure what you need, or what it'll cost? Start here — it's free. Tell me about your business and check off what you need, and I'll send you a preliminary quote. I promise the final price will be very close to it.</p>
+      <div class="card form-card">
+        <form class="consult-form" action="https://formsubmit.co/creativestephsolutions@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New free consultation request — CreativeStephSolutions">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://creativestephsolutions.vercel.app/thanks.html">
+
+          <label class="field-label" for="f-name">Your name</label>
+          <input id="f-name" type="text" name="Your name" required>
+
+          <label class="field-label" for="f-email">Your email</label>
+          <input id="f-email" type="email" name="Your email" required>
+
+          <label class="field-label" for="f-business">Business name</label>
+          <input id="f-business" type="text" name="Business name">
+
+          <label class="field-label" for="f-about">What does your business do?</label>
+          <textarea id="f-about" name="What the business does" rows="3" required></textarea>
+
+          <fieldset>
+            <legend>How many employees?</legend>
+            <label class="choice"><input type="radio" name="How many employees" value="Just me" required> Just me</label>
+            <label class="choice"><input type="radio" name="How many employees" value="2–5"> 2–5</label>
+            <label class="choice"><input type="radio" name="How many employees" value="6–10"> 6–10</label>
+            <label class="choice"><input type="radio" name="How many employees" value="11 or more"> 11 or more</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>What do you need? Check all that apply.</legend>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Website build"> Website build</label>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Facebook page setup"> Facebook page setup</label>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Facebook management"> Facebook management</label>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Business email setup"> Business email setup</label>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Logo &amp; ad design"> Logo &amp; ad design</label>
+            <label class="choice"><input type="checkbox" name="Services needed" value="Advertising &amp; promotion"> Advertising &amp; promotion</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>What should your website do? Check all that apply.</legend>
+            <p class="form-note">Only if you want a website — skip this part if you don't.</p>
+            <label class="choice"><input type="checkbox" name="Website features" value="Schedule appointments"> Schedule appointments</label>
+            <label class="choice"><input type="checkbox" name="Website features" value="Accept payments"> Accept payments</label>
+            <label class="choice"><input type="checkbox" name="Website features" value="Let customers contact me"> Let customers contact me</label>
+            <label class="choice"><input type="checkbox" name="Website features" value="Show photos or my work"> Show photos or my work</label>
+            <label class="choice"><input type="checkbox" name="Website features" value="Sell things online"> Sell things online</label>
+            <label class="choice"><input type="checkbox" name="Website features" value="Something else"> Something else</label>
+          </fieldset>
+
+          <label class="field-label" for="f-more">Anything else I should know?</label>
+          <textarea id="f-more" name="Anything else" rows="3"></textarea>
+
+          <button class="btn" type="submit">Send my free consultation request</button>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -81,12 +144,12 @@
       <h2>How It Works</h2>
       <ol class="steps">
         <li>
-          <h3>1. Email me</h3>
-          <p>Tell me what you need — a website, Facebook help, email setup, all of it, or just one piece.</p>
+          <h3>1. Tell me what you need</h3>
+          <p>Fill out the free consultation form, or email me — a website, Facebook help, email setup, all of it, or just one piece.</p>
         </li>
         <li>
-          <h3>2. Get a custom quote</h3>
-          <p>I'll quote you a price based on what you actually order. No fixed packages, no surprises later.</p>
+          <h3>2. Get a preliminary quote</h3>
+          <p>I'll send you a price based on what you told me. No fixed packages, no surprises later — and the final price will be very close to it.</p>
         </li>
         <li>
           <h3>3. 50% to start</h3>
