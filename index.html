@@ -16,6 +16,7 @@
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
       <a href="#consultation">Free Consultation</a>
+      <a href="#reviews">Reviews</a>
       <a href="#how">How It Works</a>
       <a href="#contact" class="nav-cta">Contact</a>
     </nav>
@@ -139,6 +140,43 @@
           <textarea id="f-more" name="Anything else" rows="3"></textarea>
 
           <button class="btn" type="submit">Send my free consultation request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section section-alt">
+    <div class="container">
+      <h2>Reviews</h2>
+      <p class="section-intro">Worked with me? I'd love to hear how it went — leave a review below. If you're happy for me to share your words on this page, say so, and I may feature it here.</p>
+      <div class="card form-card">
+        <form class="consult-form" action="https://formsubmit.co/creativestephsolutions@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New customer review — CreativeStephSolutions">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://creativestephsolutions.vercel.app/thanks-review.html">
+
+          <label class="field-label" for="r-name">Your name</label>
+          <input id="r-name" type="text" name="Your name" required>
+
+          <label class="field-label" for="r-business">Business name</label>
+          <input id="r-business" type="text" name="Business name">
+
+          <fieldset>
+            <legend>How many stars?</legend>
+            <label class="choice"><input type="radio" name="Rating" value="5 stars" required> 5 stars</label>
+            <label class="choice"><input type="radio" name="Rating" value="4 stars"> 4 stars</label>
+            <label class="choice"><input type="radio" name="Rating" value="3 stars"> 3 stars</label>
+            <label class="choice"><input type="radio" name="Rating" value="2 stars"> 2 stars</label>
+            <label class="choice"><input type="radio" name="Rating" value="1 star"> 1 star</label>
+          </fieldset>
+
+          <label class="field-label" for="r-review">Your review</label>
+          <textarea id="r-review" name="Review" rows="4" required></textarea>
+
+          <label class="choice"><input type="checkbox" name="Share my review" value="Yes — OK to share on the site"> It's OK to share my review on this site.</label>
+
+          <button class="btn" type="submit">Send my review</button>
         </form>
       </div>
     </div>
